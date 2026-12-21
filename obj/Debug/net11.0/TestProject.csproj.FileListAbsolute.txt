@@ -1,0 +1,16 @@
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject.deps.json
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject.runtimeconfig.json
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject.runtimeconfig.dev.json
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject.dll
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/bin/Debug/net11.0/TestProject.pdb
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.AssemblyInfoInputs.cache
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.AssemblyInfo.cs
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.csproj.CoreCompileInputs.cache
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.dll
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/refint/TestProject.dll
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.pdb
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProject.genruntimeconfig.cache
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/ref/TestProject.dll
+/Users/sahithinampally/Library/CloudStorage/OneDrive-IntraEdgeInc/Documents/CsharpProjects/TestProject/obj/Debug/net11.0/TestProj.121896E9.Up2Date
